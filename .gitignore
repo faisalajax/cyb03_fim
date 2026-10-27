@@ -1,0 +1,10 @@
+cyb03_venv/
+venv/
+*.venv/
+__pycache__/
+*.pyc
+data/hmac.key
+*.key
+data/*.log
+data/scan_state.json
+data/*.pkl
