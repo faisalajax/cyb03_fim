@@ -1,2 +1,5 @@
-tracking_mode: enabled
-baseline: hmac-sha256
+
+tracking_mode: strict_enabled
+baseline: hmac-sha512
+alert-policy: active
+validation: enforced
