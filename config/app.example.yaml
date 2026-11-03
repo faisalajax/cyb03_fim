@@ -1,5 +1,9 @@
 
+<<<<<<< HEAD
 tracking_mode: polling_mode
+=======
+tracking_mode: realtime_watcher
+>>>>>>> feature/fim-realtime-watcher
 baseline: hmac-sha512
 alert-policy: active
 validation: enforced
