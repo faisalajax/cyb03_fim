@@ -1,5 +1,5 @@
 
-tracking_mode: strict_enabled
+tracking_mode: realtime_watcher
 baseline: hmac-sha512
 alert-policy: active
 validation: enforced
