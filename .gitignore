@@ -1,10 +1,14 @@
-cyb03_venv/
-venv/
-*.venv/
+# Environment & Secret Configs
+config/app.yaml
+*.env
+*.key
+
+# Logs & Runtime Storage
+logs/
+data/
+*.log
+*.pcap
+
+# Python Cache
 __pycache__/
 *.pyc
-data/hmac.key
-*.key
-data/*.log
-data/scan_state.json
-data/*.pkl

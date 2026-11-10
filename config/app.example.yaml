@@ -1,9 +1,20 @@
+# FIM Configuration Template (cyb03_fim)
+# JANGAN ISIKAN SECRET / PRIVATE KEY DI FILE INI
 
-<<<<<<< HEAD
-tracking_mode: polling_mode
-=======
-tracking_mode: realtime_watcher
->>>>>>> feature/fim-realtime-watcher
-baseline: hmac-sha512
-alert-policy: active
-validation: enforced
+app:
+  name: "cyb03_fim"
+  environment: "development"
+  log_level: "INFO"
+
+engine:
+  hash_algorithm: "sha256"
+  poll_interval_seconds: 5
+  tracking_mode: "realtime_watcher"
+
+storage:
+  baseline_path: "data/baseline.json"
+  log_output: "logs/fim.log"
+
+alerting:
+  enabled: true
+  channel: "stdout"
