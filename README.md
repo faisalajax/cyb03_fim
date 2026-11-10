@@ -20,3 +20,15 @@ Repository ini telah dikonfigurasi dengan `.gitignore` untuk mencegah commit fil
 
 ##  Tim cyb03
 Proyek ini dikembangkan sebagai bagian dari praktikum Rekayasa Sistem: Version Control & Collaborative Engineering.
+
+## Environment Setup (Modul 6)
+
+1. Clone repositori:
+   git clone https://github.com/faisalajax/cyb03_fim.git
+   cd cyb03_fim
+
+2. Install dependency yang sudah dikunci:
+   pip install -r requirements.txt
+
+3. Buat file konfigurasi lokal dari template:
+   cp config/app.example.yaml config/app.yaml
