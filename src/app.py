@@ -4,7 +4,7 @@ from flask import Flask, render_template, redirect, request, url_for
 
 app = Flask(__name__)
 
-LOG_FILE = "/mnt/hgfs/Project.pak.aan/cyb03_fim/data/fim_events.log"
+LOG_FILE = os.getenv("FIM_LOG_FILE", "/app/data/fim_events.log")
 
 def read_logs():
     if os.path.exists(LOG_FILE):

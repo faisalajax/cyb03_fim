@@ -18,3 +18,8 @@ venv/
 .venv/
 __pycache__/
 *.pyc
+
+# Local monitored target test directory
+monitored_target/
+data/*.log
+data/*.json

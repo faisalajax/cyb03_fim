@@ -1,10 +1,12 @@
+import os
 import time
 import logging
 from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
-LOG_FILE = "/mnt/hgfs/Project.pak.aan/cyb03_fim/data/fim_events.log"
-MONITORED_DIR = "/srv/monitored"
+LOG_FILE = os.getenv("FIM_LOG_FILE", "/app/data/fim_events.log")
+os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)
+MONITORED_DIR = os.getenv("FIM_MONITORED_DIR", "/srv/monitored")
 
 # Konfigurasi format log
 logging.basicConfig(

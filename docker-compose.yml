@@ -1,0 +1,17 @@
+services:
+  cyb03-fim:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cyb03-fim-service
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - APP_ENV=production
+      - FIM_MONITORED_DIR=/srv/monitored
+      - FIM_LOG_FILE=/app/data/fim_events.log
+      - FIM_BASELINE_FILE=/app/data/baseline.json
+    volumes:
+      - ./data:/app/data
+      - ./monitored_target:/srv/monitored

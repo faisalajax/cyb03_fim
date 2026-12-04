@@ -3,8 +3,8 @@ import hashlib
 import json
 import sys
 
-MONITORED_DIR = "/srv/monitored"
-BASELINE_FILE = "/mnt/hgfs/Project.pak.aan/cyb03_fim/data/baseline.json"
+MONITORED_DIR = os.getenv("FIM_MONITORED_DIR", "/srv/monitored")
+BASELINE_FILE = os.getenv("FIM_BASELINE_FILE", "/app/data/baseline.json")
 
 def calculate_sha256(filepath):
     sha256_hash = hashlib.sha256()

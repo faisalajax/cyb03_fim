@@ -1,0 +1,12 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.xlsx
+*.pdf
+*.docx
+.env
+secrets/
+evidence/
+docs/
+tests/
