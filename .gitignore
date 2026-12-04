@@ -1,0 +1,20 @@
+# Secret & Konfigurasi Lokal (jangan masuk repo)
+.env
+config/config.yaml
+*.key
+hmac.key
+totp.key
+
+# Data Runtime, Log & Model AI
+data/
+/var/lib/fim/
+*.log
+*.pkl
+scan_state.json
+baseline.json
+
+# Python Environment
+venv/
+.venv/
+__pycache__/
+*.pyc

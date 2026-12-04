@@ -1,0 +1,31 @@
+# Template Konfigurasi FIM CYB-03 (Salin ke /etc/fim/config.yaml atau config/config.yaml)
+monitored_paths:
+  - "/srv/monitored"
+
+exclude_patterns:
+  - "*.tmp"
+  - "*.swp"
+  - "*.bak"
+
+path_categories:
+  config: [".conf", ".yaml", ".yml", ".json", ".ini"]
+  dokumen: [".pdf", ".docx", ".txt", ".md"]
+  skrip: [".py", ".sh", ".bash", ".pl"]
+
+working_hours:
+  start: 8
+  end: 17
+
+risk_thresholds:
+  medium: 0.4
+  high: 0.6
+  critical: 0.8
+
+monitor:
+  debounce_seconds: 2
+  cron_interval_minutes: 5
+
+storage:
+  data_dir: "/var/lib/fim"
+  hmac_key_path: "/etc/fim/hmac.key"
+  totp_secret_path: "/etc/fim/totp.key"

@@ -1,0 +1,8 @@
+Flask==3.0.3
+PyYAML==6.0.1
+watchdog==4.0.1
+scikit-learn==1.5.0
+joblib==1.4.2
+pyotp==2.9.0
+python-dotenv==1.0.1
+pytest==8.2.2
