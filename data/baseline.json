@@ -1,0 +1,31 @@
+{
+    "version": 1,
+    "created_at": "2026-10-27T10:54:23.812263+07:00",
+    "roots": [
+        "/srv/monitored"
+    ],
+    "files": {
+        "/srv/monitored/skrip/test.py": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": 0,
+            "mode": "0644",
+            "mtime": 1793073257,
+            "entropy": 0.0
+        },
+        "/srv/monitored/dokumen/catatan.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": 0,
+            "mode": "0644",
+            "mtime": 1793073257,
+            "entropy": 0.0
+        },
+        "/srv/monitored/config/app.conf": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": 0,
+            "mode": "0644",
+            "mtime": 1793073257,
+            "entropy": 0.0
+        }
+    },
+    "signature": "7c26a4f63deffc9554bc49de74822f66dfd93253693d51967f7893d658be39ef"
+}
