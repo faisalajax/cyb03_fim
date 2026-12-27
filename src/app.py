@@ -4,6 +4,15 @@ from flask import Flask, render_template, redirect, request, url_for
 
 app = Flask(__name__)
 
+@app.after_request
+def add_security_headers(response):
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["Referrer-Policy"] = "no-referrer"
+    response.headers["Cache-Control"] = "no-store"
+    return response
+
+
 LOG_FILE = os.getenv("FIM_LOG_FILE", "/app/data/fim_events.log")
 
 def read_logs():
@@ -48,4 +57,5 @@ def init_baseline():
 
 if __name__ == "__main__":
     print("[*] Menjalankan Dashboard FIM di http://127.0.0.1:5000")
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    debug_mode = os.getenv("FLASK_DEBUG", "false").strip().lower() == "true"
+    app.run(host="0.0.0.0", port=5000, debug=debug_mode)
